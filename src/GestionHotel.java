@@ -44,12 +44,16 @@ public class GestionHotel {
                     break;
                 case 5:
                     System.out.println("Apagando programa");
+                    System.out.printf("Ingresos totales: %f", dIngresosTotales);
                     break;
-                default:
-                    System.out.println("Opcion no válida");
+            }
+            if (opcionElegida < 1 || opcionElegida > 5) {
+                System.out.println("Opcion no válida");
             }
         } while (opcionElegida < 5);
-    }
+
+
+}
     public static void registrarEntradaHuesped(Scanner sc, String[][] matHuespedes, int[][] matNochesReservadas) {
         int iCodigo;
         int iPlanta;
